@@ -7,3 +7,19 @@
   top:0;
   left:50%;
 }
+.shows img{
+width: 300px;
+height: 500px;
+}
+.games img{
+  width: 300px;
+  height: 500px;
+}
+.artists img{
+  width: 300px;
+  height: 500px;
+}
+.albums img{
+  width: 300px;
+  height: 300px;
+}
